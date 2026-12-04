@@ -1,21 +1,16 @@
 # Pipeline reproducible --- comandos
-
 **Documento operativo --- comandos de terminal y RStudio**
-
 > Ejecutar los comandos por bloques y comprobar cada salida antes de
 > continuar. Los valores entre `<...>` deben sustituirse por valores
 > reales. Los comandos de ejemplo utilizan `DRR707944` y Ubuntu/WSL.
-
 # PARTE A --- PIPELINE BIOINFORMÁTICO (Linux/WSL)
-
 ## A1. Variables y estructura del proyecto
-
 ``` bash
 # Crear el proyecto en el sistema de archivos Linux (recomendado para WSL)
 mkdir -p ~/plastisphere_pipeline
 cd ~/plastisphere_pipeline
 
-# Variables editables
+# Variables editables a cualquier secuencia de interes o en un futuro una propia
 SAMPLE="DRR707944"
 THREADS=1
 
